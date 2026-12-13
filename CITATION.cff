@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the preprint using the information below."
+title: "A product bound for the heights of two multiplicatively independent algebraic numbers"
+authors:
+  - family-names: "shou"
+license: CC-BY-4.0
+version: "1"
+preferred-citation:
+  type: unpublished
+  title: "A product bound for the heights of two multiplicatively independent algebraic numbers"
+  authors:
+    - family-names: "shou"
+  year: 2026
+  notes: "Preprint, 14 December 2026."
